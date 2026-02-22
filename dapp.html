@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB3 Forum</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        #posts div {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+        #posts button {
+            cursor: pointer;
+            padding: 5px 10px;
+            margin-top: 5px;
+        }
+        textarea {
+            width: 100%;
+            height: 60px;
+        }
+    </style>
+</head>
+<body>
+    <h1 hidden id="accountLabel"></h1>
+    <button id="connectionButton">Connect</button>
+
+    <div hidden id="dapp">
+        <textarea id="postInput" placeholder="Write your post..."></textarea>
+        <br>
+        <button id="makePostBtn">Make Post</button>
+        <button id="clearPostBtn">Clear Posts (Owner)</button>
+        <hr>
+        <div id="posts"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/web3@4.16.0/dist/web3.min.js"></script>
+    <script src="./contract_abi.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>
